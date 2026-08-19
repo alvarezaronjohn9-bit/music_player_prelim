@@ -1,0 +1,32 @@
+name: liquid_music
+
+description: A glassmorphism music player built with Flutter, Cupertino, Material, and a custom liquid glass widget.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+  flutter: '>=3.27.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  just_audio: ^0.10.6
+  file_picker: ^11.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/audio/demo_song.wav
+    - assets/images/album_1.png
+    - assets/images/album_2.png
+    - assets/images/album_3.png
+    - assets/images/album_4.png
